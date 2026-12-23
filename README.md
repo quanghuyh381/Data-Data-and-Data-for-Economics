@@ -4,6 +4,16 @@ Learn to code for data, starting from zero. Free and open to everyone.
 
 I study Economics with Data Analytics, and I once could not code a sort in an interview. This repo is what I wish I had before it.
 
+## Why "Data, Data, and Data"?
+
+Each "Data" is a different side of working with data:
+
+| | Question it answers | Tools |
+|---|---|---|
+| **Data** Structures and Algorithms | How does the code work, and why is it fast or slow? | Python |
+| **Data** Analysis and Visualization | What does the data tell us? | Pandas, Stata, R |
+| **Data**base Management | Where is the data kept, and how do we get it? | SQL |
+
 ## Roadmap
 
 | Stage | Topics | Status |
