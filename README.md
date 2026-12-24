@@ -2,7 +2,7 @@
 
 Learn to code for data, starting from zero. Free and open to everyone.
 
-I study Economics with Data Analytics, and I once could not code a sort in an interview. This repo is what I wish I had before it.
+I study Economics with Data Analytics, and I was tired of feeling illiterate in data. If you feel the same, this repo is for you. It is what I wish I had before.
 
 ## Why "Data, Data, and Data"?
 
@@ -31,4 +31,7 @@ Each "Data" is a different side of working with data:
 
 Found a mistake or got stuck? Please open an issue.
 
-**Author:** Hoang Quang Huy, International University (VNU-HCM)
+**Authors:** 
+Hoang Quang Huy, International University (VNU-HCM)
+Nguyen Dinh Tu, International University (VNU-HCM)
+Ngo Quang Hung, Ho Chi Minh University of Technology (VNU-HCM)
