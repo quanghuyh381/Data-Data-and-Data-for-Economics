@@ -1,4 +1,4 @@
-# Data, Data, and Data for Economics Students
+# Data, Data, and Data for Economics
 
 Learn to code for data, starting from zero. Free and open to everyone.
 
